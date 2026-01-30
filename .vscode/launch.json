@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug HelloWorld",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/HelloWorld",
+      "cwd": "${workspaceFolder}/build",
+      "MIMode": "gdb"
+    }
+  ]
+}
